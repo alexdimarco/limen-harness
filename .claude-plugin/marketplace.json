@@ -1,0 +1,15 @@
+{
+  "name": "limen-harness",
+  "description": "The base instruments for any AI assistant working under the Limen method: the clock, model and session read from the harness every turn, marked compactions, and a diary that is reviewed, not only written.",
+  "owner": {
+    "name": "Alex DiMarco",
+    "url": "https://github.com/alexdimarco"
+  },
+  "plugins": [
+    {
+      "name": "limen-harness",
+      "source": "./plugins/limen-harness",
+      "description": "The clock, model and session every turn; marked compactions; a diary reviewed at a session's start, after a compaction and every forty turns."
+    }
+  ]
+}

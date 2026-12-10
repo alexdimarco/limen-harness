@@ -1,0 +1,17 @@
+{
+  "name": "limen-harness",
+  "version": "0.5.2",
+  "author": {
+    "name": "Limen, for Alex DiMarco"
+  },
+  "license": "MIT",
+  "description": "Puts a read clock, the serving model per the harness, and the session id in front of the model on every turn; the reminders file at the first turn; a kept note before and after a compaction; the four-line sheet of decisions for the person first; /remember appends a stamped line to the diary, append only; the diary is reviewed, not only written: its last entries in front of the model at the first turn, after a compaction, every forty turns, and on /diary.",
+  "userConfig": {
+    "diaryPath": {
+      "type": "string",
+      "description": "This edge's diary file (append only). Leave empty to resolve it from /diary path, LIMEN_DIARY, <cwd>/.limen/diary.md, ~/.limen/diary.md, or the record's own diary.",
+      "default": "",
+      "title": "Diary file"
+    }
+  }
+}
